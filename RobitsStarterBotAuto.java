@@ -85,7 +85,7 @@ public class RobitsStarterBotAuto extends LinearOpMode {
        private CRServo rollerI;
        private CRServo rollerF;
        
-       private Servo stick;
+       //private Servo stick;
 
        double leftPower;
        double rightPower;
@@ -119,7 +119,7 @@ public class RobitsStarterBotAuto extends LinearOpMode {
         motorCatapult = hardwareMap.dcMotor.get("catapult");
         rollerI = hardwareMap.crservo.get("rollerI");
         rollerF = hardwareMap.crservo.get("rollerF");
-        stick = hardwareMap.servo.get("stick");
+        //stick = hardwareMap.servo.get("stick");
 
         /* Most robots need the motor on one side to be reversed to drive forward
         * If the robot is driving opposite directions than expected change
