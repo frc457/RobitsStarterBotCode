@@ -127,7 +127,7 @@ public class RobitsStarterBotAuto extends LinearOpMode {
         */ 
         leftDrive.setDirection(DcMotorSimple.Direction.REVERSE);
         rightDrive.setDirection(DcMotorSimple.Direction.FORWARD);
-        motorCatapult.setDirection(DcMotorSimple.Direction.REVERSE);  
+        motorCatapult.setDirection(DcMotorSimple.Direction.FORWARD);  
         rollerI.setDirection(DcMotorSimple.Direction.REVERSE);  
         rollerF.setDirection(DcMotorSimple.Direction.FORWARD);
         
